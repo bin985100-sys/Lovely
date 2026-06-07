@@ -1,0 +1,8 @@
+{
+  "name": "Lovely",
+  "description": "An offline-first glassmorphic music player with audio parsing, progress tracking, and customizable album databases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
